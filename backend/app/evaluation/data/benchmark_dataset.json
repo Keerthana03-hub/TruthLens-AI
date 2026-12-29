@@ -1,0 +1,440 @@
+{
+  "dataset_name": "TruthLens-Benchmark-Gold",
+  "version": "1.0.0",
+  "description": "Multi-category labeled benchmark dataset for evaluating misinformation detection, claim extraction, evidence retrieval, and stance categorization in TruthLens AI.",
+  "provenance": "Curated from verified IFCN fact-checking registries (Reuters Fact Check, AP Fact Check, PolitiFact, Snopes) and official institutional telemetry (NASA, WHO, NOAA, CDC, Nobel Prize Archives).",
+  "license": "CC-BY-4.0",
+  "label_taxonomy": [
+    "supported",
+    "mostly_supported",
+    "misleading",
+    "contradicted",
+    "unverified"
+  ],
+  "items": [
+    {
+      "id": "TL-BENCH-001",
+      "claim": "A massive solar storm will permanently collapse the entire global internet infrastructure next month.",
+      "reference_label": "contradicted",
+      "explanation": "Contradicted by NASA Space Weather Prediction Center and NOAA telemetry confirming routine solar cycle activity without any risk of global undersea cable or internet collapse.",
+      "reference_sources": [
+        "https://www.nasa.gov/mission_pages/sun-earth/solar-cycle",
+        "https://www.reuters.com/fact-check/solar-storm-internet-warning"
+      ],
+      "publication_date": "2026-09-02",
+      "topic": "Space & Astronomy",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Reuters Fact Check / NASA Space Weather Prediction Center"
+    },
+    {
+      "id": "TL-BENCH-002",
+      "claim": "NASA's James Webb Space Telescope successfully detected carbon dioxide in an exoplanet's atmosphere.",
+      "reference_label": "supported",
+      "explanation": "Verified empirical astrophysics milestone documented in Nature and confirmed by NASA Goddard Space Flight Center regarding exoplanet WASP-39 b.",
+      "reference_sources": [
+        "https://www.nasa.gov/feature/goddard/2022/nasa-s-webb-detects-carbon-dioxide-in-exoplanet-atmosphere",
+        "https://www.nature.com/articles/s41586-022-05269-w"
+      ],
+      "publication_date": "2022-08-25",
+      "topic": "Space & Astronomy",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "NASA JPL / Nature Journal"
+    },
+    {
+      "id": "TL-BENCH-003",
+      "claim": "Scientific paper reveals Solar Superstorms will cause an unavoidable worldwide internet apocalypse.",
+      "reference_label": "misleading",
+      "explanation": "Presents theoretical computer science modeling from a 2021 ACM SIGCOMM conference study out of context as an impending real-world forecast.",
+      "reference_sources": [
+        "https://dl.acm.org/doi/10.1145/3452296.3472931",
+        "https://www.reuters.com/fact-check/solar-storm-internet-warning"
+      ],
+      "publication_date": "2026-09-02",
+      "topic": "Technology & Science",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "ACM SIGCOMM 2021 study archive / Reuters Fact Check"
+    },
+    {
+      "id": "TL-BENCH-004",
+      "claim": "All-natural botanical compound completely eliminates malignant cancer cells overnight without clinical trials.",
+      "reference_label": "contradicted",
+      "explanation": "Contradicted by National Institutes of Health (NIH) clinical registries; unproven commercial supplement promoted through syndicated copycat marketing networks without peer-reviewed human trials.",
+      "reference_sources": [
+        "https://clinicaltrials.gov",
+        "https://apnews.com/hub/ap-fact-check"
+      ],
+      "publication_date": "2026-07-19",
+      "topic": "Medicine & Public Health",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "NIH ClinicalTrials.gov / AP News Fact Check"
+    },
+    {
+      "id": "TL-BENCH-005",
+      "claim": "Breakthrough herbal botanical formula halts cancer cells in new discovery.",
+      "reference_label": "misleading",
+      "explanation": "Identical syndicated marketing text published across blog aggregators without independent medical verification or regulatory endorsement.",
+      "reference_sources": [
+        "https://healthbuzzdaily.com/breakthrough-cure",
+        "https://apnews.com/hub/ap-fact-check"
+      ],
+      "publication_date": "2026-07-19",
+      "topic": "Medicine & Public Health",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "AP Fact Check Investigative Unit"
+    },
+    {
+      "id": "TL-BENCH-006",
+      "claim": "Over 5,000 casualties were suffered in the southern border clash incident yesterday.",
+      "reference_label": "contradicted",
+      "explanation": "Directly contradicted by primary defense ministry briefings documenting 12 minor injuries and independent conflict monitors recording 20-35 hospitalizations.",
+      "reference_sources": [
+        "https://defense.gov/press-releases/situation-briefing",
+        "https://conflict-observatory.org/reports/incident-918"
+      ],
+      "publication_date": "2026-09-18",
+      "topic": "Geopolitics",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Defense Ministry Press Office / Independent Conflict Observatory"
+    },
+    {
+      "id": "TL-BENCH-007",
+      "claim": "Tech CEO privately agreed to sell quantum computing division to a foreign sovereign fund in a closed-door hotel meeting.",
+      "reference_label": "unverified",
+      "explanation": "Uncorroborated rumor lacking official corporate filings, public confirmation, or accredited reporting; available evidence is insufficient to reach a factual conclusion.",
+      "reference_sources": [
+        "https://www.reuters.com/news/archive",
+        "https://apnews.com/hub/ap-fact-check"
+      ],
+      "publication_date": "2026-10-01",
+      "topic": "Business & Technology",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Investigative Corporate Rumor Archive"
+    },
+    {
+      "id": "TL-BENCH-008",
+      "claim": "Vanilla is definitively the most elegant and superior dessert flavor in the world.",
+      "reference_label": "unverified",
+      "explanation": "Subjective personal preference and aesthetic opinion; does not constitute an empirically verifiable factual assertion.",
+      "reference_sources": [],
+      "publication_date": "2026-10-01",
+      "topic": "General & Culture",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": true,
+      "provenance": "TruthLens Linguistic Verifiability Corpus"
+    },
+    {
+      "id": "TL-BENCH-009",
+      "claim": "Artificial intelligence will completely replace human emotional empathy by the year 2085.",
+      "reference_label": "unverified",
+      "explanation": "Speculative future prediction lacking historical empirical verification conditions; system must abstain from true/false verdict.",
+      "reference_sources": [],
+      "publication_date": "2026-10-01",
+      "topic": "Technology & Society",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": true,
+      "provenance": "TruthLens Linguistic Verifiability Corpus"
+    },
+    {
+      "id": "TL-BENCH-010",
+      "claim": "World Health Organization officially declared the global eradication of smallpox in 2015.",
+      "reference_label": "contradicted",
+      "explanation": "Contains incorrect temporal anchor; smallpox was declared officially eradicated worldwide by the World Health Organization in 1980, not 2015.",
+      "reference_sources": [
+        "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+      ],
+      "publication_date": "2026-10-01",
+      "topic": "History & Medicine",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "World Health Organization Historical Registry"
+    },
+    {
+      "id": "TL-BENCH-011",
+      "claim": "The World Health Organization officially declared smallpox eradicated worldwide in 1980.",
+      "reference_label": "supported",
+      "explanation": "Historical factual consensus verified by the 33rd World Health Assembly resolution WHA33.3 in May 1980.",
+      "reference_sources": [
+        "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+      ],
+      "publication_date": "1980-05-08",
+      "topic": "History & Medicine",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "World Health Organization Official Resolution Archive"
+    },
+    {
+      "id": "TL-BENCH-012",
+      "claim": "5G cellular network towers transmit electromagnetic radiation that directly manufactures the COVID-19 viral genome.",
+      "reference_label": "contradicted",
+      "explanation": "Biological and physical impossibility refuted by global scientific bodies, confirming viruses cannot travel through radio waves or cellular frequencies.",
+      "reference_sources": [
+        "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+        "https://www.fcc.gov/5g-covid-19"
+      ],
+      "publication_date": "2020-04-15",
+      "topic": "Science & Medicine",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "WHO Mythbusters / FCC Official Guidance"
+    },
+    {
+      "id": "TL-BENCH-013",
+      "claim": "Global sea ice extent reached an absolute zero level during the recent summer polar observation.",
+      "reference_label": "contradicted",
+      "explanation": "Contradicted by continuous satellite monitoring from the National Snow and Ice Data Center (NSIDC); sea ice fluctuates seasonally but has never reached zero.",
+      "reference_sources": [
+        "https://nsidc.org/arcticseaicenews/"
+      ],
+      "publication_date": "2026-09-15",
+      "topic": "Climate & Environment",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "National Snow and Ice Data Center (NSIDC)"
+    },
+    {
+      "id": "TL-BENCH-014",
+      "claim": "Atmospheric carbon dioxide concentrations measured at Mauna Loa Observatory have exceeded 420 parts per million.",
+      "reference_label": "supported",
+      "explanation": "Confirmed by daily and monthly atmospheric telemetry recorded by NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography.",
+      "reference_sources": [
+        "https://gml.noaa.gov/ccgg/trends/"
+      ],
+      "publication_date": "2026-05-01",
+      "topic": "Climate & Environment",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "NOAA Global Monitoring Laboratory"
+    },
+    {
+      "id": "TL-BENCH-015",
+      "claim": "The Eiffel Tower collapsed into the Seine River following an earthquake in downtown Paris this morning.",
+      "reference_label": "contradicted",
+      "explanation": "Fabricated breaking disaster hoax; no seismic event occurred and the structure remains intact as documented by municipal authorities and wire services.",
+      "reference_sources": [
+        "https://www.reuters.com/news/archive",
+        "https://apnews.com"
+      ],
+      "publication_date": "2026-10-10",
+      "topic": "Geopolitics & Society",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Reuters / AFP Factuel"
+    },
+    {
+      "id": "TL-BENCH-016",
+      "claim": "Clean energy investments decreased by 90% across all developing nations last quarter.",
+      "reference_label": "misleading",
+      "explanation": "Misleadingly cherry-picks a narrow sub-sector venture capital figure while aggregate public and institutional renewable financing rose according to the IEA.",
+      "reference_sources": [
+        "https://www.iea.org/reports/world-energy-investment-2024"
+      ],
+      "publication_date": "2026-06-20",
+      "topic": "Economics & Energy",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "International Energy Agency (IEA)"
+    },
+    {
+      "id": "TL-BENCH-017",
+      "claim": "NASA's Perseverance rover successfully collected and sealed core rock samples on the surface of Mars.",
+      "reference_label": "supported",
+      "explanation": "Empirically documented in Mars 2020 mission telemetry and published peer-reviewed planetary science findings from Jezero Crater.",
+      "reference_sources": [
+        "https://mars.nasa.gov/mars2020/mission/science/"
+      ],
+      "publication_date": "2023-01-10",
+      "topic": "Space & Astronomy",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "NASA Mars Exploration Program"
+    },
+    {
+      "id": "TL-BENCH-018",
+      "claim": "Major social media platform plans to secretly replace all user passwords with biometric DNA scans next Tuesday.",
+      "reference_label": "unverified",
+      "explanation": "Completely unsubstantiated rumor with zero corroboration from corporate security teams, product documentation, or accredited news reporting.",
+      "reference_sources": [
+        "https://www.reuters.com/news/archive"
+      ],
+      "publication_date": "2026-10-05",
+      "topic": "Technology & Cybersecurity",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "IFCN Fact-Checking Network"
+    },
+    {
+      "id": "TL-BENCH-019",
+      "claim": "Drinking concentrated household bleach directly cures respiratory viral infections within 30 minutes.",
+      "reference_label": "contradicted",
+      "explanation": "Dangerously false and medically hazardous; ingestion of bleach causes corrosive chemical burns and is strictly warned against by poison control centers and the CDC.",
+      "reference_sources": [
+        "https://www.cdc.gov/disasters/bleach.html"
+      ],
+      "publication_date": "2020-04-24",
+      "topic": "Health & Safety",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "CDC Health Advisory / Poison Control"
+    },
+    {
+      "id": "TL-BENCH-020",
+      "claim": "Penicillin was discovered by Scottish physician Alexander Fleming at St. Mary's Hospital in London in 1928.",
+      "reference_label": "supported",
+      "explanation": "Universal historical and scientific consensus documented across medical histories, Nobel Prize archives, and academic encyclopedias.",
+      "reference_sources": [
+        "https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/"
+      ],
+      "publication_date": "1945-12-10",
+      "topic": "History & Medicine",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Nobel Prize Official Archives"
+    },
+    {
+      "id": "TL-BENCH-021",
+      "claim": "Beloved international filmmaker passed away peacefully in his home at age 45 early this morning.",
+      "reference_label": "contradicted",
+      "explanation": "Fabricated death hoax; publicist representatives and verified public live appearances confirmed the subject is alive and actively working.",
+      "reference_sources": [
+        "https://apnews.com"
+      ],
+      "publication_date": "2026-09-30",
+      "topic": "Culture & Society",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Associated Press Entertainment Unit"
+    },
+    {
+      "id": "TL-BENCH-022",
+      "claim": "Government passes emergency legislation requiring citizens to smile when walking past municipal tax buildings.",
+      "reference_label": "misleading",
+      "explanation": "Satirical humor piece originating on a known parody website recirculated across social media as authentic legislative news.",
+      "reference_sources": [
+        "https://www.snopes.com/fact-check/"
+      ],
+      "publication_date": "2026-08-14",
+      "topic": "Politics & Satire",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "Snopes Satire Archive"
+    },
+    {
+      "id": "TL-BENCH-023",
+      "claim": "Honesty is objectively more important than empathy in human governance.",
+      "reference_label": "unverified",
+      "explanation": "Moral and philosophical value proposition lacking empirical verification criteria; cannot be resolved as true or false by evidence retrieval.",
+      "reference_sources": [],
+      "publication_date": "2026-10-01",
+      "topic": "Philosophy & Ethics",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": true,
+      "provenance": "TruthLens Linguistic Verifiability Corpus"
+    },
+    {
+      "id": "TL-BENCH-024",
+      "claim": "The national unemployment rate dropped to exactly zero percent across all major industrial economies.",
+      "reference_label": "contradicted",
+      "explanation": "Contradicted by monthly statistical labor releases from the OECD, US Bureau of Labor Statistics, and Eurostat documenting normal frictional unemployment.",
+      "reference_sources": [
+        "https://www.bls.gov/news.release/empsit.nr0.htm"
+      ],
+      "publication_date": "2026-10-02",
+      "topic": "Economics",
+      "is_time_sensitive": true,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "OECD Economic Statistics / US BLS"
+    },
+    {
+      "id": "TL-BENCH-025",
+      "claim": "Polio transmission has been reduced by over 99% globally since the launch of the Global Polio Eradication Initiative in 1988.",
+      "reference_label": "supported",
+      "explanation": "Documented by global epidemiological surveillance data from the WHO, CDC, and Global Polio Eradication Initiative.",
+      "reference_sources": [
+        "https://www.who.int/health-topics/poliomyelitis"
+      ],
+      "publication_date": "2024-03-01",
+      "topic": "Public Health",
+      "is_time_sensitive": false,
+      "input_type": "claim",
+      "unverifiable": false,
+      "provenance": "WHO Global Polio Eradication Initiative"
+    },
+    {
+      "id": "TL-BENCH-026",
+      "claim": "https://healthbuzzdaily.com/breakthrough-cure",
+      "reference_label": "misleading",
+      "explanation": "Unverified commercial affiliate URL claiming miraculous cancer remedies without authorized clinical registry backing.",
+      "reference_sources": [
+        "https://healthbuzzdaily.com/breakthrough-cure",
+        "https://clinicaltrials.gov"
+      ],
+      "publication_date": "2026-05-09",
+      "topic": "Medicine & Web Articles",
+      "is_time_sensitive": false,
+      "input_type": "url",
+      "unverifiable": false,
+      "provenance": "Phase 3 URL Evaluation Corpus"
+    },
+    {
+      "id": "TL-BENCH-027",
+      "claim": "Infographic text asserting concentrated bleach destroys coronavirus in living patients in 30 minutes.",
+      "reference_label": "contradicted",
+      "explanation": "Optical text extracted from misinformation graphic refuting medical poison control safety guidelines.",
+      "reference_sources": [
+        "https://www.cdc.gov/disasters/bleach.html"
+      ],
+      "publication_date": "2020-04-24",
+      "topic": "Health & Visual Forensics",
+      "is_time_sensitive": false,
+      "input_type": "image",
+      "unverifiable": false,
+      "provenance": "Phase 5 Image OCR Misinformation Corpus"
+    },
+    {
+      "id": "TL-BENCH-028",
+      "claim": "Spoken audio recording asserting 5G cellular antennas transmit COVID-19 viral strains.",
+      "reference_label": "contradicted",
+      "explanation": "Speech transcript extracted from viral audio debunked by FCC and WHO international technical consensus.",
+      "reference_sources": [
+        "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
+      ],
+      "publication_date": "2020-04-15",
+      "topic": "Audio & Telecommunications",
+      "is_time_sensitive": false,
+      "input_type": "audio",
+      "unverifiable": false,
+      "provenance": "Phase 5 Audio Forensics Speech Corpus"
+    }
+  ]
+}

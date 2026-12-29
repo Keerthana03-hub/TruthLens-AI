@@ -1,0 +1,40 @@
+Category,Name,Version,License,Source,Notes
+Project,TruthLens AI,0.3.0,,Local project,"Misinformation detection platform with React frontend and FastAPI backend"
+Frontend,React,^19.2.8,,npm,UI library
+Frontend,React DOM,^19.2.8,,npm,DOM rendering for React
+Frontend,Lucide React,^1.55.0,,npm,Icons used in UI components
+Frontend,Vite,^8.3.0,,npm,Build tool and dev server
+Frontend,TypeScript,~6.0.2,,npm,Static type checking
+Frontend,@vitejs/plugin-react,^6.1.1,,npm,React integration for Vite
+Frontend,Tailwind CSS,^3.4.19,,npm,Utility-first styling
+Frontend,PostCSS,^8.5.29,,npm,CSS processing
+Frontend,Autoprefixer,^10.6.1,,npm,CSS prefixing
+Frontend,@types/react,^19.2.18,,npm,Type definitions for React
+Frontend,@types/react-dom,^19.2.7,,npm,Type definitions for React DOM
+Frontend,@types/node,^24.13.3,,npm,Node.js type definitions
+Frontend,Vitest,^5.0.3,,npm,Unit test runner
+Frontend,@testing-library/react,^16.3.3,,npm,React UI testing
+Frontend,@testing-library/dom,^10.4.2,,npm,DOM testing utilities
+Frontend,jsdom,^29.1.1,,npm,DOM environment for tests
+Frontend,oxlint,^1.81.0,,npm,JavaScript/TypeScript linting
+Backend,FastAPI,>=0.110.0,<1.0.0,,pip,Main web API framework
+Backend,Uvicorn,>=0.28.0,<1.0.0,,pip,ASGI server for FastAPI
+Backend,Pydantic,>=2.6.0,<3.0.0,,pip,Validation and schema management
+Backend,Pydantic Settings,>=2.2.0,<3.0.0,,pip,Environment settings support
+Backend,SQLAlchemy,>=2.0.28,<3.0.0,,pip,Database ORM
+Backend,Pytest,>=8.0.0,<9.0.0,,pip,Python unit testing
+Backend,HTTPX,>=0.27.0,<1.0.0,,pip,HTTP client for async requests
+Backend,python-dotenv,>=1.0.1,<2.0.0,,pip,Loads environment variables from .env
+Backend,spaCy,>=3.7.0,,pip,NLP processing and NER
+Backend,scikit-learn,>=1.4.0,,pip,Vectorization and cosine similarity fallback
+Backend,SentenceTransformers,>=2.5.0,,pip,Semantic embeddings
+Backend,BeautifulSoup4,>=4.12.0,,pip,HTML parsing for article extraction
+Backend,python-multipart,>=0.0.9,,pip,File upload parsing
+Backend,Pillow,>=10.0.0,,pip,Image processing
+Backend,OpenCV Python Headless,>=4.8.0,,pip,Computer vision and multimedia processing
+Backend,EasyOCR,>=1.7.0,,pip,OCR for image analysis
+Data Store,SQLite,Default local DB,,Local runtime,Configured in backend settings as default database
+Data Store,PostgreSQL,Production-ready via SQLAlchemy,,Optional runtime,Architecture is compatible with PostgreSQL for future deployment
+Security,SSRF protections,Custom logic,,Internal code,Protected URL analysis using hostname/IP validation and redirect checks
+Security,Health checks,Custom logic,,Internal code,API health endpoint checks app and database status
+Notes,License verification required for all third-party packages,NA,,Project governance,"Check upstream package licenses before commercial redistribution or production deployment."

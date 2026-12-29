@@ -1,0 +1,57 @@
+# ==============================================================================
+# TruthLens AI - Root .gitignore
+# ==============================================================================
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Backend Python
+backend/venv/
+backend/.venv/
+backend/env/
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*/*/__pycache__/
+backend/*/*/*/__pycache__/
+*.py[cod]
+*$py.class
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Backend Local Environments & SQLite Databases
+backend/.env
+backend/.env.local
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+*.db
+*.sqlite3
+
+# Frontend Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.cache/
+frontend/.temp/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
